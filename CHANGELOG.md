@@ -9,11 +9,11 @@ project uses [SemVer](https://semver.org/spec/v2.0.0.html).
 A snippet can now hold several actions, run in order on one terminal, and Settings > Shortcuts can start from another terminal's keys. A vault file damaged on disk says why it does not open and can be rebuilt, and the MCP plugin can add and edit hosts.
 
 ### Added
-- Snippets hold a list of actions run in order on one terminal: commands, waits, terminal actions, other snippets, and saving output to a file (#254, by @hamidrg20001379).
+- Snippets hold a list of actions run in order on one terminal: commands, waits, terminal actions, other snippets, and saving output to a file (#254, by @hamid-r-ghorbani).
 - A snippet waits for a command to finish (OSC 133), for text or a regular expression in the output, or for a time; a failed command stops the run.
 - A running snippet shows in the status bar with Cancel, and the terminal's context menu can stop it.
 - Save steps write into the snippet output folder, Settings > Terminal.
-- Copy Last Command + Output copies the shell's last command and everything it printed, for shells with OSC 133 integration (#253, by @hamidrg20001379).
+- Copy Last Command + Output copies the shell's last command and everything it printed, for shells with OSC 133 integration (#253, by @hamid-r-ghorbani).
 - Settings > Shortcuts presets: Windows Terminal (Windows), Tabby, and iTerm2 (macOS); a preset changes only the keys that terminal has.
 - Settings > Shortcuts exports your shortcuts to a file and imports them back.
 - The keyboard's Menu key opens the terminal's context menu at the text cursor.
@@ -197,7 +197,7 @@ Split panes come into their own: each pane of a split tab can carry its own titl
 - The five most recent hosts sit in the `+` popover and the strip's right-click menu; the tray's Recent hosts and the Windows JumpList fill in at last (#206).
 - Ask before closing a tab or the app with a live session (Settings > Terminal, off by default), the window close and the tray's Quit included (#204, by @shideqin).
 - A closed quick-connect tab comes back through Reopen Closed Tab and asks for its password again (#186).
-- Copy Screen copies the viewport as drawn, from the terminal's context menu or the tab menu (#198, by @hamidrg20001379).
+- Copy Screen copies the viewport as drawn, from the terminal's context menu or the tab menu (#198, by @hamid-r-ghorbani).
 - The terminal's context menu names the chord for Copy, Paste and Paste selection, read from the live bindings (#187).
 - Ctrl+click on a link in a remote pane asks first, naming the host that printed it and the full target (Settings > Terminal, on by default) (#200, by @kblock1).
 - A CLI login's loopback callback (`aws sso login` and the like) is forwarded over the session's SSH connection, so the login finishes in your browser (#200, by @kblock1).
